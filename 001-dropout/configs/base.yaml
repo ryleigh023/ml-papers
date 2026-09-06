@@ -1,0 +1,8 @@
+train_size: 300        # small on purpose, to induce overfitting
+hidden_size: 256       # wide relative to train_size -> enough capacity to memorize
+epochs: 300
+batch_size: 32
+lr: 0.05
+dropout_p: 0.5         # the paper's commonly-used hidden-layer dropout rate
+seeds: [0, 1, 2]
+ablation_ps: [0.0, 0.2, 0.5, 0.7]   # for the Day 5 ablation
