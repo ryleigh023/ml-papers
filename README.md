@@ -6,18 +6,11 @@ reproducing the central claim of machine learning papers to learn how the mechan
 
 ## index
 
-| # | paper | year | status | result / takeaway |
-|---|-------|------|--------|--------------------|
-| 001 | dropout | 2014 | not started | |
-| 002 | batch normalization | 2015 | not started | |
-| 003 | adam | 2014 | not started | |
-| 004 | resnet | 2015 | not started | |
-| 005 | word2vec | 2013 | not started | |
-| 006 | layer normalization | 2016 | not started | |
-| 007 | vae | 2013 | not started | |
-| 008 | gan | 2014 | not started | |
-| 009 | dcgan | 2015 | not started | |
-| 010 | attention is all you need | 2017 | not started | |
+| # | paper | year | 
+|---|-------|------|
+| 001 | dropout | 2014 |
+
+| 002 | attention is all you need | 2017 |
 
 status is one of: not started, in progress, done, partial (didn't fully match).
 
